@@ -9,6 +9,7 @@ Current Milestones: ( 2026.11.24 )
 - Screen Unlock , Capacitive keys work, with backlight.
 - Apps stay open.
 - Wifi Connects.
+- Wifi now has its own MAC, and able to load webpages.
 
 
 Not working yet:
