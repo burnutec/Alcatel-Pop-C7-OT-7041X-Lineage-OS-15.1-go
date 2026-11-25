@@ -18,6 +18,5 @@ Current Milestones: ( 2026.11.24 )
 
 
 Not working yet:
-* Random graphics crashes (being fixed)
-* Sound, camera, Bluetooth
-* Mobile network (untested)
+* Camera, Bluetooth
+* Mobile network (untested) No 3G network available.
