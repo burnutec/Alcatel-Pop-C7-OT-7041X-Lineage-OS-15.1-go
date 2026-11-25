@@ -12,7 +12,9 @@ Current Milestones: ( 2026.11.24 )
 - Wifi now has its own MAC, and able to load webpages.
 
 ( 2026.11.25 )
- -RIL , Baseband , IMEI , audio on 3.5mm jack. 
+ - RIL , Baseband , IMEI , audio on 3.5mm jack. 
+ - Microphone as sound input device.
+ - Louspeaker as ringer and as playback device.
 
 
 Not working yet:
