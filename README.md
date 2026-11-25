@@ -11,6 +11,9 @@ Current Milestones: ( 2026.11.24 )
 - Wifi Connects.
 - Wifi now has its own MAC, and able to load webpages.
 
+( 2026.11.25 )
+ -RIL , Baseband , IMEI , audio thriugh 3.5mm jack. 
+
 
 Not working yet:
 * Random graphics crashes (being fixed)
