@@ -20,6 +20,6 @@ Current Milestones: ( 2026.11.24 )
  - Accelerometer -> Screen rotation.
 
 Not working yet:
-* Camera
+* Cameras , Loudspeaker - Ringer.
 * Mobile network (untested) No 3G network available.
 * 3.5mm Audio jack , system can't get its state reliably.
