@@ -12,7 +12,7 @@ Current Milestones: ( 2026.11.24 )
 - Wifi now has its own MAC, and able to load webpages.
 
 ( 2026.11.25 )
- - RIL (No 3G network so calls untested ), Baseband , IMEI , audio on 3.5mm jack. 
+ - RIL (No 3G network so calls untested ), Baseband , IMEI.
  - Microphone as sound input device.
 
 ( 2026.12.09 )
@@ -22,3 +22,4 @@ Current Milestones: ( 2026.11.24 )
 Not working yet:
 * Camera
 * Mobile network (untested) No 3G network available.
+* 3.5mm Audio jack , system can't get its state reliably.
