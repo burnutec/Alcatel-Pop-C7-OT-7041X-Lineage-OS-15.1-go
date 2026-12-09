@@ -14,9 +14,10 @@ Current Milestones: ( 2026.11.24 )
 ( 2026.11.25 )
  - RIL (No 3G network so calls untested ), Baseband , IMEI , audio on 3.5mm jack. 
  - Microphone as sound input device.
- - 
+
 ( 2026.12.09 )
  - Bluetooth
+ - Accelerometer -> Screen rotation.
 
 Not working yet:
 * Camera
