@@ -12,11 +12,12 @@ Current Milestones: ( 2026.11.24 )
 - Wifi now has its own MAC, and able to load webpages.
 
 ( 2026.11.25 )
- - RIL , Baseband , IMEI , audio on 3.5mm jack. 
+ - RIL (No 3G network so calls untested ), Baseband , IMEI , audio on 3.5mm jack. 
  - Microphone as sound input device.
- - Louspeaker as ringer and as playback device.
-
+ - 
+( 2026.12.09 )
+ - Bluetooth
 
 Not working yet:
-* Camera, Bluetooth
+* Camera
 * Mobile network (untested) No 3G network available.
