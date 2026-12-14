@@ -19,7 +19,12 @@ Current Milestones: ( 2026.11.24 )
  - Bluetooth
  - Accelerometer -> Screen rotation.
 
+( 2026.12.13 )  
+ - Powered off charging
+ - Loudspeaker - Ringer
+ - Standby mode fix no reboot if woke after 5 mins.
+
 Not working yet:
-* Cameras , Loudspeaker - Ringer.
+* Cameras.
 * Mobile network (untested) No 3G network available.
 * 3.5mm Audio jack , system can't get its state reliably.
