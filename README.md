@@ -28,3 +28,6 @@ Not working yet:
 * Cameras.
 * Mobile network (untested) No 3G network available.
 * 3.5mm Audio jack , system can't get its state reliably.
+Fornt Camera support dropped.
+
+Credits:
