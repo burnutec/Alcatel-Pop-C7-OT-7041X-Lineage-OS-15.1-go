@@ -1,0 +1,9 @@
+audio.primary.mt6582.so
+camera.default.so
+camera.mt6582.so
+gps.default.so
+gralloc.mt6582.so
+hwcomposer.mt6582.so
+lights.default.so
+memtrack.mt6582.so
+radio.fm.mt6582.so

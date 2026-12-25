@@ -1,0 +1,14 @@
+6620_launcher
+bmc156d
+ccci_fsd
+ccci_mdinit
+drvbd
+gsm0710muxd
+lsm303md
+md_ctrl
+msensord
+mtk_agpsd
+muxreport
+nvram_daemon
+thermal_manager
+wmt_loader

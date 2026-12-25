@@ -1,0 +1,7 @@
+ROMv1_patch_1_0_hdr.bin
+ROMv1_patch_1_1_hdr.bin
+WIFI_RAM_CODE_SOC
+WMT_SOC.cfg
+catcher_filter_1_wg_n.bin
+modem.img
+modem_1_wg_n.img
