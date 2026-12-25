@@ -82,3 +82,6 @@ libstagefrighthw.so
 libstlport.so
 libvcodecdrv.so
 libvcodec_utility.so
+libmtk_mmutils.so
+mtk-ril.so
+sensors.mt6582.so
