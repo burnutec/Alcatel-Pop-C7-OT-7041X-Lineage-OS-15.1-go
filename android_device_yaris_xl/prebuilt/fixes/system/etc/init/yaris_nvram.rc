@@ -1,0 +1,11 @@
+# yaris_xl: expose the raw NVRAM region before nvram_daemon (class main) runs
+on post-fs
+    exec - root root -- /system/bin/sh /system/bin/yaris_nvram.sh
+
+# Bluetooth runs as an app: let it read its own NVRAM config (BT_Addr, FILE_VER) after nvram_daemon
+on property:service.nvram_init=Ready
+    chmod 0771 /data/nvram/APCFG
+    chmod 0771 /data/nvram/APCFG/APRDEB
+    chmod 0771 /data/nvram/APCFG/APRDCL
+    chmod 0664 /data/nvram/APCFG/APRDEB/BT_Addr
+    chmod 0664 /data/nvram/APCFG/APRDCL/FILE_VER

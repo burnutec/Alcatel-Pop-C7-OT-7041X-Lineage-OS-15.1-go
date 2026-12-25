@@ -1,0 +1,4 @@
+# yaris_xl: ccci_mdinit (H30 v2) waits for ccci.decrypt.state; the stock v1 ccci_fsd never sets it.
+# Device is unencrypted, so release mdinit as soon as /data is ready.
+on post-fs-data
+    setprop ccci.decrypt.state 1

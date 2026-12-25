@@ -1,0 +1,3 @@
+# yaris_xl: restore the factory Wi-Fi MAC after nvram_daemon has populated /data/nvram
+on property:service.nvram_init=Ready
+    exec - root system -- /system/bin/sh /system/bin/yaris_wifimac.sh
