@@ -1,0 +1,15 @@
+diff --git a/prebuilt/common/etc/apns-conf.xml b/prebuilt/common/etc/apns-conf.xml
+index 7acf184..e499128 100644
+--- a/prebuilt/common/etc/apns-conf.xml
++++ b/prebuilt/common/etc/apns-conf.xml
+@@ -322,6 +322,10 @@
+   <apn carrier="T-Mobile MMS" mcc="216" mnc="30" apn="mms" proxy="" port="" mmsproxy="212.051.126.010" mmsport="8080" mmsc="http://mms.t-mobile.hu/servlets/mms" user="mms" password="mms" authtype="1" type="mms" />
+   <apn carrier="Telekom HU NET" mcc="216" mnc="30" apn="internet.telekom" type="default,supl" />
+   <apn carrier="Telekom HU MMS" mcc="216" mnc="30" apn="internet.telekom" mmsc="http://mms.t-mobile.hu/servlets/mms" mmsproxy="212.51.126.10" mmsport="8080" type="mms" />
++  <apn carrier="One HU Internet" mcc="216" mnc="70" apn="internet" user="" password="" type="default,supl" />
++  <apn carrier="One HU MMS" mcc="216" mnc="70" apn="mms" mmsc="http://mms.one.hu/servlets/mms" mmsproxy="80.244.97.2" mmsport="8080" type="mms" />
++  <apn carrier="One HU Internet (ex-DIGI SIM)" mcc="216" mnc="03" apn="internet" user="" password="" type="default,supl" />
++  <apn carrier="One HU MMS (ex-DIGI SIM)" mcc="216" mnc="03" apn="mms" mmsc="http://mms.one.hu/servlets/mms" mmsproxy="80.244.97.2" mmsport="8080" type="mms" />
+   <apn carrier="Vodafone HU" mcc="216" mnc="70" apn="internet.vodafone.net" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
+   <apn carrier="VF Internet VitaMax" mcc="216" mnc="70" apn="vitamax.internet.vodafone.net" user="" password="" type="default,supl" />
+   <apn carrier="Vodafone HU MMS" mcc="216" mnc="70" apn="mms.vodafone.net" proxy="" port="" user="" password="" mmsc="http://mms.vodafone.hu/servlets/mms" mmsproxy="80.244.97.2" mmsport="8080" type="mms" />

@@ -1,0 +1,13 @@
+diff --git a/lmkd/lmkd.c b/lmkd/lmkd.c
+index 5cfa2c8..ed4c905 100644
+--- a/lmkd/lmkd.c
++++ b/lmkd/lmkd.c
+@@ -843,7 +843,7 @@ static int init(void) {
+     maxevents++;
+ 
+     has_inkernel_module = !access(INKERNEL_MINFREE_PATH, W_OK);
+-    use_inkernel_interface = has_inkernel_module && !is_go_device;
++    use_inkernel_interface = has_inkernel_module; /* yaris_xl: no memcg in 3.10 kernel, use in-kernel LMK even on Go */
+ 
+     if (use_inkernel_interface) {
+         ALOGI("Using in-kernel low memory killer interface");
