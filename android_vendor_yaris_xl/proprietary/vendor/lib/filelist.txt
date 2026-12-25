@@ -1,0 +1,6 @@
+libWVStreamControlAPI_L3.so
+libWVphoneAPI.so
+libaudiopolicymanager.so
+libfrsdk.so
+libwvdrm_L3.so
+libwvm.so
